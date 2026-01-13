@@ -1,0 +1,235 @@
+[2026-01-11 01:42:52] [INFO    ] discord.client: logging in using static token
+[2026-01-11 01:42:55] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: a1998ce1ed1a9742ee0ee70deb6b5e0b).
+[2026-01-11 01:49:40] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 122, in verify
+    @app_commands.describe(roblox_username='Your Roblox username')
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/interactions.py", line 858, in defer
+    response = await adapter.create_interaction_response(
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/tree.py", line 1297, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'verify' raised an exception: NotFound: 404 Not Found (error code: [2026-01-11 01:51:56] [WARNING ] discord.webhook.async_: Webhook ID 1459817089580793856 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 01:51:56] [WARNING ] discord.webhook.async_: Webhook ID 1459817089580793856 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 01:51:57] [WARNING ] discord.webhook.async_: Webhook ID 1459817089580793856 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 01:51:57] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 125, in verify
+    except Exception as e2:
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/interactions.py", line 858, in defer
+    response = await adapter.create_interaction_response(
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/webhook/async_.py", line 226, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 40060): Interaction has already been acknowledged.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/tree.py", line 1297, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.[2026-01-11 01:59:07] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 122, in verify
+    print(f'Found guild: {guild_obj.name} (ID: {guild_id})')
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/interactions.py", line 858, in defer
+    response = await adapter.create_interaction_response(
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/tree.py", line 1297, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'verify' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+[2026-01-11 02:00:47] [WARNING ] discord.webhook.async_: Webhook ID 1459819314956865699 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:00:47] [WARNING ] discord.webhook.async_: Webhook ID 1459819314956865699 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:00:47] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.[2026-01-11 02:00:47] [WARNING ] discord.webhook.async_: Webhook ID 1459819314956865699 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:00:48] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 125, in verify
+    guild_obj = discord.Object(id=guild_id)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/interactions.py", line 858, in defer
+    response = await adapter.create_interaction_response(
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/webhook/async_.py", line 226, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 40060): Interaction has already been acknowledged.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/tree.py", line 1297, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+  Fil[2026-01-11 02:04:51] [WARNING ] discord.webhook.async_: Webhook ID 1459820340132970507 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:04:51] [WARNING ] discord.webhook.async_: Webhook ID 1459820340132970507 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:04:52] [WARNING ] discord.webhook.async_: Webhook ID 1459820340132970507 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:04:52] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 122, in verify
+    print(f'Found guild: {guild_obj.name} (ID: {guild_id})')
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/interactions.py", line 858, in defer
+    response = await adapter.create_interaction_response(
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/webhook/async_.py", line 226, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 40060): Interaction has already been acknowledged.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/tree.py", line 1297, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command [2026-01-11 02:11:58] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent cal[2026-01-11 02:11:58] [WARNING ] discord.webhook.async_: Webhook ID 1459822131142594735 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:11:58] [WARNING ] discord.webhook.async_: Webhook ID 1459822131142594735 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:11:59] [WARNING ] discord.webhook.async_: Webhook ID 1459822131142594735 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:11:59] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 122, in verify
+    # Start cleanup task
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/interactions.py", line 858, in defer
+    response = await adapter.create_interaction_response(
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/webhook/async_.py", line 226, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 40060): Interaction has already been acknowledged.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/tree.py", line 1297, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/Users[2026-01-11 02:14:43] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 125, in verify
+    # Sync slash commands (guild-specific for instant sync)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/interactions.py", line 858, in defer
+    response = await adapter.create_interaction_response(
+  File "/Users/braydenkozak/Library/Pyt[2026-01-11 02:14:43] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 122, in verify
+    # Start cleanup task
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/interactions.py", line 858, in defer
+    response = await adapter.create_interaction_response(
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/webhook/async_.py", line 226, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 40060): Interaction has already been acknowledged.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Pytho[2026-01-11 02:18:43] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session a1998ce1ed1a9742ee0ee70deb6b5e0b.
+[2026-01-11 02:20:54] [WARNING ] discord.webhook.async_: Webhook ID 1459824377758613677 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:20:54] [WARNING ] discord.webhook.async_: Webhook ID 1459824377758613677 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:20:54] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 125, in verify
+    # Sync slash commands (guild-specific for instant sync)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/interactions.py", line 858, in de[2026-01-11 02:20:54] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 122, in verify
+    # Start cleanup task
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/interactions.py", line 858, in defer
+    response = await adapter.create_interaction_response(
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/webhook/async_.py", line 226, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 40060): Interaction has already been acknowledged.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/tree.py", line 1297, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/Users/bray[2026-01-11 02:23:47] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 125, in verify
+    # Sync slash commands (guild-specific for instant sync)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/interactions.py", line 858, in defer
+    response = await adapter.create_interaction_response(
+  File "/Users/braydenkozak/Librar[2026-01-11 02:23:47] [WARNING ] discord.webhook.async_: Webhook ID 1459825104816050310 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:23:48] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 122, in verify
+    # Start cleanup task
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/interactions.py", line 858, in defer
+    response = await adapter.create_interaction_response(
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/webhook/async_.py", line 226, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 40060): Interaction has already been acknowledged.
+
+The above exception [2026-01-11 02:25:52] [WARNING ] discord.webhook.async_: Webhook ID 1459825630039375873 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:25:53] [WARNING ] discord.webhook.async_: Webhook ID 1459825630039375873 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:25:53] [WARNING ] discord.webhook.async_: Webhook ID 1459825630039375873 is rate limited. Retrying in 0.30 seconds.
+[2026-01-11 02:25:53] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 125, in verify
+    # Sync slash commands (guild-specific for instant sync)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/interactions.py", line 858, in defer
+    response = await adapter.create_interaction_response(
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/webhook/async_.py", line 226, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 40060): Interaction has already been acknowledged.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/tree.py", line 1297, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'verify' raised an exception: HTTPException: 400 Bad Request (error code: 40060): Interaction has already been acknowledged.
+nsformed_values)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'verify' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction

@@ -1,0 +1,53 @@
+[2026-01-11 01:40:56] [INFO    ] discord.client: logging in using static token
+[2026-01-11 01:40:57] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 2987db78890059791e19ca893146dc85).
+[2026-01-11 01:49:41] [ERROR   ] discord.app_commands.tree: Ignoring exception in command 'verify'
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/aiohttp/connector.py", line 1562, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/aiohttp/connector.py", line 1178, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/aiohttp/connector.py", line 1209, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/aiohttp/resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 856, in getaddrinfo
+    return await self.run_in_executor(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/thread.py", line 52, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 953, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 135, in verify
+    'code': code,
+  File "/Users/braydenkozak/WashVerse Bot/bot.py", line 53, in get_user_id
+    async with session.get(f'https://api.roblox.com/users/get-by-username?username={username}') as resp:
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/aiohttp/client.py", line 1510, in __aenter__
+    self._resp: _RetType = await self._coro
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/aiohttp/client.py", line 779, in _request
+    resp = await handler(req)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/aiohttp/client.py", line 734, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/aiohttp/connector.py", line 1239, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/aiohttp/connector.py", line 1568, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host api.roblox.com:443 ssl:default [nodename nor servname provided, or not known]
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/tree.py", line 1297, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+  File "/Users/braydenkozak/Library/Python/3.9/lib/python/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'verify' raised an exception: ClientConnectorDNSError: Cannot connect to host api.roblox.com:443 ssl:default [nodename nor servname provided, or not known]

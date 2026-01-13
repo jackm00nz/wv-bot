@@ -1,0 +1,4135 @@
+[2026-01-12 01:18:19] [INFO    ] discord.client: logging in using static token
+[2026-01-12 01:18:19] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: f575bc2ec7ac894e1f42709654b506c8).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+[2026-01-12 01:42:26] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 02:17:16] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 02:32:22] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 02:32:27] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: bca75a1d51330138b9c4dc0b13aa771d).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 03:26:19] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 03:26:25] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 94a819453ed1dc3ec2ae00fd20deece3).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 03:29:00] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 03:29:05] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 86bf51af7f1798248bfd083006de30ec).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 03:30:23] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 86bf51af7f1798248bfd083006de30ec.
+[2026-01-12 03:52:37] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 03:52:42] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: d678922002570e19f3191bc2646a472e).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 04:00:19] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 04:00:25] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: cab9b0106d1feb1c68f4f7c1d03daeeb).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 04:27:25] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 04:27:31] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: a81cac0defbe08e9ae08426b77092da0).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 05:14:31] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 05:14:37] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 09b9aad799eb6099e7ec4923242cdfb6).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 05:28:04] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 05:28:09] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: a4d492a243d4b94ba92fdf5f4ae06107).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 05:45:03] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 06:00:05] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 06:17:21] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 06:29:00] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 06:29:06] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: cf20d20729001eaf073421d4e0156c67).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 07:02:27] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 07:02:32] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 462e8a881bb8e6b07f5fc463227456e6).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 07:10:29] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 07:10:34] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 0ab6a98bfd8808a0053b3d5b5ee6421f).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 07:30:16] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 07:30:22] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: ea7cb15eb38cc7437de73d15e82791e5).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 08:22:19] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 08:31:02] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 08:31:09] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: b67c262affb12c4167840625c35b3eb5).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 09:21:04] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 09:21:09] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 40fc0b431a6fcbd30b3871c601ae4835).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 09:32:23] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 09:32:28] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: f8586f7ac1c0bebe32a179d515c80b2d).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 09:37:55] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 09:38:00] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 23bad75623f9879b119b3185a57435d8).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 09:54:25] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 09:54:30] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: e3a9bc9ed91bf4c615ae0b9556acd6bc).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 09:55:29] [WARNING ] discord.gateway: Can't keep up, shard ID None websocket is 37.3s behind.
+[2026-01-12 10:12:10] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 10:20:25] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 10:20:31] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: f72e030a37a2fd0610980b5724a05890).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 10:32:59] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 10:33:05] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: d41d5605945bf9190f88d2a03a773305).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 11:34:19] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 11:34:25] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 728d6540dd94770ad7a2d6f96d62ed4d).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 12:10:15] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 12:10:21] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 93a381d4c73d5473ab392f7b302cfe76).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 12:27:43] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 12:27:48] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 4adf11ab613c140697c7a8b227135915).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 12:35:29] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 12:35:35] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: fa4b41d5e14bbc4d2c6a1b8cd88e4a14).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 13:00:56] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 13:01:01] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 5318ed1019d15da87255260fae40d69e).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 13:27:35] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 13:27:41] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 9f135e97d020d8d1f46e94923f359b28).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 13:28:26] [WARNING ] discord.gateway: Can't keep up, shard ID None websocket is 37.3s behind.
+[2026-01-12 13:36:33] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 13:36:38] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 117e213bc0c530b9a719f0796f66e6f1).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 13:53:56] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 13:54:01] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 99b3a3d9f4b866aa4808b6a040ff7cda).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 14:19:55] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 14:20:01] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 3be30977f2f68fc0a213a351be650885).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 14:25:25] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 14:25:31] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: fa0b678e252d414837ce08006007c8d1).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 14:37:38] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 14:37:43] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 059a5f39674bcd751080824f3c2255c8).
+[2026-01-12 14:38:12] [WARNING ] discord.state: Shard ID 0 timed out waiting for chunks for guild_id 1354544590354382930.
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 14:38:28] [WARNING ] discord.gateway: Can't keep up, shard ID None websocket is 27.7s behind.
+[2026-01-12 14:54:23] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 14:54:28] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 4328c4d1e82b7ea87825d968f6fa09a1).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 14:57:23] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 14:57:29] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 3671cdb95eca3e341814fa5f618e8843).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 15:02:58] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 15:03:04] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: fc7b59e38ed5fbfac07da8feb2f8f409).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 15:07:36] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 15:07:42] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 217edbdab04e9ae7f9018361c317ee12).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 15:11:04] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 15:11:10] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 08f97f309867de35b987662bbf8712b0).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 15:18:36] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 15:18:42] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 54253ce2e7c110b444e43caccb251f3e).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 15:24:01] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 15:24:06] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: fb00d197058cc64a0569671915109478).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 15:24:51] [WARNING ] discord.gateway: Can't keep up, shard ID None websocket is 32.4s behind.
+[2026-01-12 15:38:13] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 15:38:19] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 52dc0e6659e84e0653f64184321f9def).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 15:53:55] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 15:54:00] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: fa5f871e2432e4fd7e8f95376c57dc1f).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 15:58:55] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 15:59:01] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 0320d36a1d8999354ce2ee577942c2b4).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 16:02:41] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 16:02:46] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 0c698410b00bf3c148718ef4f82e383b).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 16:10:24] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 16:10:30] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 8ea8eb59407041d8097e40efa6e67647).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 16:11:14] [WARNING ] discord.gateway: Can't keep up, shard ID None websocket is 15.0s behind.
+[2026-01-12 16:17:35] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 16:17:40] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 867b37f4a741d8dcbbc1957645983969).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 16:21:12] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 16:21:18] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 0e74975b79e163f2227d6771b4ecacef).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 16:23:06] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 0e74975b79e163f2227d6771b4ecacef.
+[2026-01-12 16:39:10] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 16:39:15] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: e0721588df9ac1bf6ea8a86f54a798dc).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 16:57:33] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 17:14:21] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 17:19:42] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 17:19:48] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: f23bed75f2753921fd7098f4a96a6ae6).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 17:28:11] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 17:28:16] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: c593e02fb6f6a76c598ed8ba2713712e).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 17:33:33] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 17:33:39] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: e6e4cd27a8563f9920574a608225b05b).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 17:40:22] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 17:40:29] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 015806e1829ddcc05049a3201c270ece).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 18:00:53] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 18:00:58] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: d81d9deb1ac194c42b20445caecdcd37).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 18:06:48] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 18:06:54] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 5a643549fe7c00e0aa081badae3d2c29).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 18:08:28] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 5a643549fe7c00e0aa081badae3d2c29.
+[2026-01-12 18:11:38] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 18:11:43] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: e5f290d0770abe0837d31e6facd846de).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+[2026-01-12 18:14:25] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 18:14:30] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 81e0990752acaac981ab2c3d570feafd).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+✓ Restored support panel view in support
+[2026-01-12 18:16:09] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 81e0990752acaac981ab2c3d570feafd.
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+[2026-01-12 18:18:23] [WARNING ] discord.gateway: Can't keep up, shard ID None websocket is 31.5s behind.
+[2026-01-12 18:41:22] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 18:41:28] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 2e36ccd87c9db46d3336e39598c38425).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 18:57:06] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 18:57:11] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 1fde78cfd2e87e463ac65f7bdb1859f6).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 19:02:12] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 19:02:17] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: e2cb50ef144c6138cbf0c5406d941bbc).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 19:03:55] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session e2cb50ef144c6138cbf0c5406d941bbc.
+[2026-01-12 19:20:33] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 19:20:39] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 9918afe451206582e6b724f216897de3).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 19:24:27] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 19:24:33] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: a68d4779830215acfe686e7877a563b5).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 19:26:58] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 19:27:03] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 03290e74d05a34fa24c362562b13ddf6).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 19:42:06] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 19:42:12] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: e4fddff4235368e3c6393fb4a399e18e).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 19:59:16] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 20:00:58] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 20:01:04] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 8f5a3ee268f42b900c81dadd0719d6f4).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 20:02:46] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 8f5a3ee268f42b900c81dadd0719d6f4.
+[2026-01-12 20:04:17] [WARNING ] discord.gateway: Can't keep up, shard ID None websocket is 22.1s behind.
+[2026-01-12 20:08:02] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 20:08:08] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 0b80cdb3b1bcc480903bec19b16ccc27).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 21:01:33] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 21:01:39] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 3c9587c72a8e35650062d721949e2c80).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 21:02:30] [WARNING ] discord.gateway: Can't keep up, shard ID None websocket is 39.5s behind.
+[2026-01-12 21:19:36] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 21:19:42] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 0f0ef5ce8a9dfd6e98392e51997cd0a9).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 21:35:19] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 21:35:25] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: a7a0443e969dcad1a32e794c33b7f6d5).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 21:44:11] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 21:44:17] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: eebb4339c0c7f9862ad1a209edb1c117).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 22:33:09] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 22:41:51] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 22:41:56] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: b2fe3a131d24eeaf43515f6e14fed78b).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 22:45:18] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session b2fe3a131d24eeaf43515f6e14fed78b.
+[2026-01-12 23:19:47] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 23:19:52] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 9a83308cfb847f171ecad84f6d127338).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-12 23:45:52] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-12 23:45:58] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 092b9b7e4467ce1af3ccca4e0bf61def).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-13 00:03:26] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-13 00:18:32] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-13 00:18:37] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: a11edb42df535586af959d6b8a255281).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-13 00:47:19] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-13 00:47:24] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: b5e5377b1a003e74f7de6df7e2084ff6).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-13 01:25:19] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-13 01:25:24] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: cb02ec4531b4789415de97373c5bec42).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-13 01:29:55] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-13 01:30:00] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: d0efc76174f147a2f83a5e7c0fd58639).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-13 01:45:38] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-13 01:45:43] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 197706d2b2c44b5ca5e6ef654d12583d).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-13 01:47:48] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-13 01:47:53] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: b15932aa55804cbb0f18622bc4853dd7).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-13 02:49:08] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-13 02:49:13] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: a6b5f1c9bff4072b591a842231268093).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-13 03:36:42] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-13 03:36:48] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 4c55a67768831bfb1a69c821acd276e0).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
+[2026-01-13 03:42:09] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-01-13 03:42:15] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: a2ae0ca229c82f878987533ecf0f2cda).
+william.fromwashverse#5204 has connected to Discord!
+Bot is in 3 guild(s)
+Found guild: 🧽 WashVerse (ID: 921922548088832050)
+Attempting to sync commands to guild 921922548088832050...
+Commands in tree: 4
+  - verify: Start the Roblox account verification process
+  - confirm: Confirm your verification after adding the code to your Roblox profile
+  - checkrank: Check your current Roblox rank
+  - unverify: Unlink your Roblox account
+Sync returned: 38 commands
+✓ Synced 38 command(s) to guild 921922548088832050
+  - myactivity
+  - viewactivity
+  - setrequirement
+  - distribute
+  - getroles
+  - timeout
+  - warn
+  - kick
+  - tempban
+  - ban
+  - chatlock
+  - modlogs
+  - modlog-remove
+  - suspend
+  - demote
+  - terminate
+  - loa
+  - suggest
+  - suggestion-approve
+  - suggestion-deny
+  - viewalliances
+  - viewrepresentatives
+  - assignrep
+  - changerep
+  - createalliance
+  - checkin
+  - otd
+  - training
+  - shift
+  - log
+  - viewlog
+  - lock
+  - conclude
+  - createpanel
+  - transfer
+  - add
+  - 24hr
+  - 12hr
+✓ Restored support panel view in support
